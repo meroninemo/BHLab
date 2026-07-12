@@ -1,0 +1,4 @@
+# Black Hole Simulator - dependencies
+# (tkinter, used for one-time monitor detection, ships with Python)
+taichi>=1.7.0
+numpy>=1.24
